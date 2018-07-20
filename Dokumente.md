@@ -1,0 +1,1 @@
+In Secretary werden alle **Dokumente des Geldverkehrs**, die ein Unternehmen haben kann, schlicht als _Dokumente _bezeichnet. Ein Dokument kann demnach sein: Rechnung, Angebot, Einnahme, Ausgabe, (Mitglieds-)Beiträge, Mieten etc. Dokumente werden in Ordnern kategorisiert. An anderer Stelle wurde gezeigt, wie man den Ordner "Rechnungen" anlegt.
