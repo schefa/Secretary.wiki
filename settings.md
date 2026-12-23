@@ -32,9 +32,11 @@ Joomla's standard Access Control List editor, scoped per section (Component, Bus
 
 *Show* opens a section; on its own it reaches only the user's own records. Seeing other people's records takes *Show Others* or *Edit* on the section, or *Show Others* on the single record. "Own" means created by the user, and for documents also addressed to the user's contact. The same rule applies to the autocomplete searches in the forms. A user who should pick from all contacts or products when writing a document therefore needs *Show Others* on Contacts or Products.
 
+A record that names another one by its number takes only one the user may see: a document its contact and the contact's connection, an event or project its document, a contact its connections, an event, project or task its team, a product its suppliers, and a new document the products it is made from. The one a record names already stays when someone else saves it, and its details (a document's contact, the document of a project) are shown only to those who may see it.
+
 ## Elsewhere in the sidebar
 
-Also under *Setup*, with Templates, Files, Database and this Configuration (each of the following backed by the generic `view=items&extension=<name>` list, same list/toolbar pattern as [Documents](documents.md)):
+Also under *Setup*, with Templates, Files, Database and this Configuration (each of the following backed by the generic `view=items&extension=<name>` list, same list/toolbar pattern as [Documents](documents.md)). Like this Configuration, these lists are for users with *Configure* on the Component; *Delete* alone removes nothing there:
 - **Data Fields** (`extension=fields`) - custom fields available on records, surfaced as the *Extended* tab when editing a Document
 - **Status** (`extension=status`) - the set of statuses a document/contact can be in
 - **Units** (`extension=entities`) - quantity units for products/time (e.g. hours, pieces, kg)
